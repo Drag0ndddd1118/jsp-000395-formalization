@@ -31,3 +31,12 @@ theorem jsp_000395_no_universal_constant :
 theorem jsp_000395_singleton_lt_two {a n m : ℕ} (ha : 2 ≤ a) (han : a ≤ n) (hnm : n < m) :
     JSP395.multipleDensity {a} m < 2 * JSP395.multipleDensity {a} n :=
   JSP395.singleton_density_lt_two ha han hnm
+
+#print axioms jsp_000395_erdos488_disproved
+#print axioms jsp_000395_unbounded_real
+#print axioms jsp_000395_no_universal_constant
+#print axioms jsp_000395_singleton_lt_two
+#print axioms JSP395.singleton_constant_two_sharp
+#print axioms JSP395.primorial_sq_le_four_two_pow_totient_sq
+#print axioms JSP395.bloom_unbounded_density_ratio
+#print axioms JSP395.bloom_unbounded_density_quotient
