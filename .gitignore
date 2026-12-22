@@ -1,3 +1,2 @@
 /.lake
-/.colab_sessions.json
-
+/.colab_sessions*
